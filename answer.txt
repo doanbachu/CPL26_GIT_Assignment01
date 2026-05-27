@@ -1,0 +1,13 @@
+Merge Conflict Explanation
+
+A merge conflict happens when two branches modify the same line of the same file in different ways.
+
+In this assignment, branchA changed the line in conflict.txt to:
+"This line is changed by branchA."
+
+branchB changed the same line in conflict.txt to:
+"This line is changed by branchB."
+
+When merging branchB into branchA, Git could not automatically decide which version should be kept, so it reported a merge conflict.
+
+To resolve the conflict, I opened conflict.txt, removed the conflict markers, combined the changes into one final line, then used git add and git commit to complete the merge.
